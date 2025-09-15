@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "22.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "depenses-project",
+    "libraryId": "77b0a562-17de-4318-a82c-959c6970fa3c",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "depenses project",
+    "solutionShortDescription": "depenses project description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

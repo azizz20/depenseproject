@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "employe-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/employe/EmployeWebPart.js",
+          "manifest": "./src/webparts/employe/EmployeWebPart.manifest.json"
+        }
+      ]
+    },
+    "liste-depenses-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/listeDepenses/ListeDepensesWebPart.js",
+          "manifest": "./src/webparts/listeDepenses/ListeDepensesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "EmployeWebPartStrings": "lib/webparts/employe/loc/{locale}.js",
+    "ListeDepensesWebPartStrings": "lib/webparts/listeDepenses/loc/{locale}.js"
+  }
+}

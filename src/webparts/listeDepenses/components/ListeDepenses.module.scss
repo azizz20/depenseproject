@@ -1,0 +1,85 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.listeDepenses {
+  overflow: hidden;
+  padding: 2em;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  text-align: center;
+  color: #1d4ed8;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.noData {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #6b7280;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease-in-out;
+}
+
+.table th,
+.table td {
+  border: 1px solid #e5e7eb;
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.table th {
+  background-color: #2563eb;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f3f4f6;
+}
+
+.table tr:hover {
+  background-color: #dbeafe;
+  cursor: pointer;
+  transform: translateY(-1px);
+  transition: all 0.2s ease-in-out;
+}
+
+.table .actions button {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.table .actions .editBtn {
+  background-color: #facc15;
+  color: #000;
+}
+
+.table .actions .deleteBtn {
+  background-color: #dc2626;
+  color: #fff;
+}
+
+.table .actions button:hover {
+  opacity: 0.85;
+}

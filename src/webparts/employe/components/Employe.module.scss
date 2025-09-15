@@ -1,0 +1,126 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.employe {
+  overflow: hidden;
+  padding: 1em;
+  color: var(--bodyText);
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+
+  .welcome {
+    text-align: center;
+    margin-bottom: 20px;
+    h2 {
+      color: #0078d4;
+      font-size: 1.8rem;
+    }
+  }
+
+  /* Formulaire */
+  form {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+
+    h3 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    div {
+      margin-bottom: 12px;
+
+      label {
+        font-weight: 600;
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      input[type="text"],
+      input[type="number"],
+      input[type="date"],
+      textarea,
+      select {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 0.95rem;
+        &:focus {
+          border-color: #0078d4;
+          outline: none;
+        }
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 60px;
+      }
+    }
+
+    button {
+      background-color: #0078d4;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.2s;
+
+      &:hover {
+        background-color: #005a9e;
+      }
+    }
+  }
+
+  /* Tableau */
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+    th,
+    td {
+      border: 1px solid #ccc;
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f0f0f0;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+      background-color: #e6f0fa;
+    }
+  }
+
+  /* Liens */
+  .links {
+    a {
+      text-decoration: none;
+      color: var(--link);
+      &:hover {
+        text-decoration: underline;
+        color: var(--linkHovered);
+      }
+    }
+  }
+
+  .welcomeImage {
+    width: 100%;
+    max-width: 420px;
+  }
+}
